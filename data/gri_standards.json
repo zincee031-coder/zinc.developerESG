@@ -1,0 +1,308 @@
+{
+  "GRI1": {
+    "number": "GRI 1",
+    "name": "Foundation 2021",
+    "name_cn": "基础 2021",
+    "category": "通用标准",
+    "category_en": "Universal",
+    "description": "GRI 1 outlines the purpose and system of the GRI Standards.",
+    "description_cn": "概述GRI标准的目的和体系，解释关键概念及报告要求。"
+  },
+  "GRI2": {
+    "number": "GRI 2",
+    "name": "General Disclosures 2021",
+    "name_cn": "一般披露 2021",
+    "category": "通用标准",
+    "category_en": "Universal",
+    "description": "Contains disclosures about the organization's profile, governance, strategy, ethics, and stakeholder engagement.",
+    "description_cn": "包含关于组织概况、治理、战略、道德和利益相关方参与方面的披露项。"
+  },
+  "GRI3": {
+    "number": "GRI 3",
+    "name": "Material Topics 2021",
+    "name_cn": "实质性议题 2021",
+    "category": "通用标准",
+    "category_en": "Universal",
+    "description": "Provides guidance on determining material topics and the disclosure process.",
+    "description_cn": "提供确定实质性议题的指南及报告每个实质性议题的过程。"
+  },
+  "GRI201": {
+    "number": "GRI 201",
+    "name": "Economic Performance 2016",
+    "name_cn": "经济绩效 2016",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Covers economic performance, market presence, indirect economic impacts, and climate change financial implications.",
+    "description_cn": "涵盖组织经济绩效、市场表现、间接经济影响及气候变化财务影响。"
+  },
+  "GRI202": {
+    "number": "GRI 202",
+    "name": "Market Presence 2016",
+    "name_cn": "市场表现 2016",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Addresses wage ratios and proportion of senior management from local community.",
+    "description_cn": "涉及标准起薪与当地最低工资比率及本地招聘高管比例。"
+  },
+  "GRI203": {
+    "number": "GRI 203",
+    "name": "Indirect Economic Impacts 2016",
+    "name_cn": "间接经济影响 2016",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Covers infrastructure investments and significant indirect economic impacts.",
+    "description_cn": "涵盖基础设施投资及重大间接经济影响（包括正面和负面外部性）。"
+  },
+  "GRI204": {
+    "number": "GRI 204",
+    "name": "Procurement Practices 2016",
+    "name_cn": "采购实践 2016",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Requires disclosure of proportion of spending on local suppliers.",
+    "description_cn": "要求披露在重要运营地点对本地供应商的采购支出比例。"
+  },
+  "GRI205": {
+    "number": "GRI 205",
+    "name": "Anti-corruption 2016",
+    "name_cn": "反腐败 2016",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Covers corruption risk assessment, anti-corruption training, and confirmed incidents.",
+    "description_cn": "涵盖腐败风险评估、反腐败培训及已确认的腐败事件。"
+  },
+  "GRI206": {
+    "number": "GRI 206",
+    "name": "Anti-competitive Behavior 2016",
+    "name_cn": "反竞争行为 2016",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Requires disclosure of legal actions for anti-competitive behavior.",
+    "description_cn": "要求披露涉及反竞争行为、反垄断和垄断实践的法律诉讼。"
+  },
+  "GRI207": {
+    "number": "GRI 207",
+    "name": "Tax 2019",
+    "name_cn": "税务 2019",
+    "category": "经济",
+    "category_en": "Economic",
+    "description": "Covers tax governance, stakeholder engagement on tax, and country-by-country reporting.",
+    "description_cn": "涵盖税务治理、利益相关方税务沟通及国别税务报告。"
+  },
+  "GRI301": {
+    "number": "GRI 301",
+    "name": "Materials 2016",
+    "name_cn": "物料 2016",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers materials used, recycled input materials, and reclaimed products.",
+    "description_cn": "涵盖按重量或体积计算的物料用量、再生原料及回收产品。"
+  },
+  "GRI302": {
+    "number": "GRI 302",
+    "name": "Energy 2016",
+    "name_cn": "能源 2016",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers energy consumption, intensity, and reductions.",
+    "description_cn": "涵盖组织内外能源消耗、能源强度及能源消耗减少。"
+  },
+  "GRI303": {
+    "number": "GRI 303",
+    "name": "Water and Effluents 2018",
+    "name_cn": "水资源与污水 2018",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers water withdrawal, discharge, consumption, and water-related impact management.",
+    "description_cn": "涵盖取水、排水、耗水及全价值链水影响管理。"
+  },
+  "GRI304": {
+    "number": "GRI 304",
+    "name": "Biodiversity 2016",
+    "name_cn": "生物多样性 2016",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers operational sites in protected areas, biodiversity impacts, and species affected.",
+    "description_cn": "涵盖保护区运营点、生物多样性重大影响及受影响的IUCN物种。"
+  },
+  "GRI305": {
+    "number": "GRI 305",
+    "name": "Emissions 2016",
+    "name_cn": "排放 2016",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers Scope 1, 2, 3 GHG emissions, intensity, reductions, and air pollutants.",
+    "description_cn": "涵盖范围1/2/3温室气体排放、排放强度、减排量及大气污染物。"
+  },
+  "GRI306": {
+    "number": "GRI 306",
+    "name": "Waste 2020",
+    "name_cn": "废弃物 2020",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers waste generation, management, and disposal methods.",
+    "description_cn": "涵盖废弃物产生、管理及处置方式（包括转移和直接处置）。"
+  },
+  "GRI308": {
+    "number": "GRI 308",
+    "name": "Supplier Environmental Assessment 2016",
+    "name_cn": "供应商环境评估 2016",
+    "category": "环境",
+    "category_en": "Environmental",
+    "description": "Covers supplier screening using environmental criteria and supply chain impacts.",
+    "description_cn": "涵盖使用环境标准筛选新供应商及供应链负面环境影响。"
+  },
+  "GRI401": {
+    "number": "GRI 401",
+    "name": "Employment 2016",
+    "name_cn": "雇佣 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers new hires, turnover, benefits, and parental leave.",
+    "description_cn": "涵盖新员工招聘、员工流失、全职员工福利及育儿假。"
+  },
+  "GRI402": {
+    "number": "GRI 402",
+    "name": "Labor/Management Relations 2016",
+    "name_cn": "劳资关系 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Requires disclosure of minimum notice periods regarding operational changes.",
+    "description_cn": "要求披露关于运营变更的最短通知期（含集体协议规定）。"
+  },
+  "GRI403": {
+    "number": "GRI 403",
+    "name": "Occupational Health and Safety 2018",
+    "name_cn": "职业健康安全 2018",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers OHS management system, hazard identification, incident investigation, and worker participation.",
+    "description_cn": "涵盖职业健康安全管理体系、危害识别、事故调查、员工参与及工伤统计。"
+  },
+  "GRI404": {
+    "number": "GRI 404",
+    "name": "Training and Education 2016",
+    "name_cn": "培训与教育 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers training hours, skill programs, and performance reviews.",
+    "description_cn": "涵盖人均培训小时数、技能提升计划及绩效考核覆盖率。"
+  },
+  "GRI405": {
+    "number": "GRI 405",
+    "name": "Diversity and Equal Opportunity 2016",
+    "name_cn": "多元化与平等机会 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers diversity in governance and workforce, and gender pay ratio.",
+    "description_cn": "涵盖治理机构和员工的多元化及性别薪酬比率。"
+  },
+  "GRI406": {
+    "number": "GRI 406",
+    "name": "Non-discrimination 2016",
+    "name_cn": "反歧视 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Requires disclosure of total number of discrimination incidents and corrective actions.",
+    "description_cn": "要求披露歧视事件总数及采取的纠正措施。"
+  },
+  "GRI407": {
+    "number": "GRI 407",
+    "name": "Freedom of Association and Collective Bargaining 2016",
+    "name_cn": "结社自由与集体谈判 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers operations and suppliers where collective bargaining rights may be at risk.",
+    "description_cn": "涵盖结社自由和集体谈判权利可能受风险的运营点和供应商。"
+  },
+  "GRI408": {
+    "number": "GRI 408",
+    "name": "Child Labor 2016",
+    "name_cn": "童工 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers operations and suppliers at significant risk for child labor.",
+    "description_cn": "涵盖存在童工事件重大风险的运营点和供应商。"
+  },
+  "GRI409": {
+    "number": "GRI 409",
+    "name": "Forced or Compulsory Labor 2016",
+    "name_cn": "强迫或强制劳动 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers operations and suppliers at significant risk for forced labor.",
+    "description_cn": "涵盖存在强迫或强制劳动事件重大风险的运营点和供应商。"
+  },
+  "GRI410": {
+    "number": "GRI 410",
+    "name": "Security Practices 2016",
+    "name_cn": "安保实践 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Requires disclosure of security personnel trained in human rights policies.",
+    "description_cn": "要求披露接受过人权利政策培训的安保人员比例。"
+  },
+  "GRI411": {
+    "number": "GRI 411",
+    "name": "Rights of Indigenous Peoples 2016",
+    "name_cn": "原住民权利 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers incidents of violations involving indigenous peoples' rights.",
+    "description_cn": "涵盖涉及侵犯原住民权利的已识别事件及采取的行动。"
+  },
+  "GRI413": {
+    "number": "GRI 413",
+    "name": "Local Communities 2016",
+    "name_cn": "当地社区 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers community engagement, impact assessments, and negative impacts on communities.",
+    "description_cn": "涵盖社区参与、影响评估及对当地社区的重大负面影响。"
+  },
+  "GRI414": {
+    "number": "GRI 414",
+    "name": "Supplier Social Assessment 2016",
+    "name_cn": "供应商社会评估 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers supplier screening using social criteria and supply chain impacts.",
+    "description_cn": "涵盖使用社会标准筛选供应商及供应链负面社会影响。"
+  },
+  "GRI415": {
+    "number": "GRI 415",
+    "name": "Public Policy 2016",
+    "name_cn": "公共政策 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Requires disclosure of political contributions by country and beneficiary.",
+    "description_cn": "要求披露按国家和接受者分类的政治捐款。"
+  },
+  "GRI416": {
+    "number": "GRI 416",
+    "name": "Customer Health and Safety 2016",
+    "name_cn": "客户健康与安全 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers assessment of health and safety impacts of products and services.",
+    "description_cn": "涵盖产品和服务健康安全影响评估及违规事件。"
+  },
+  "GRI417": {
+    "number": "GRI 417",
+    "name": "Marketing and Labeling 2016",
+    "name_cn": "营销与标识 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Covers product labeling requirements and marketing communications compliance.",
+    "description_cn": "涵盖产品标识要求及营销传播违规事件。"
+  },
+  "GRI418": {
+    "number": "GRI 418",
+    "name": "Customer Privacy 2016",
+    "name_cn": "客户隐私 2016",
+    "category": "社会",
+    "category_en": "Social",
+    "description": "Requires disclosure of substantiated complaints about customer privacy breaches.",
+    "description_cn": "要求披露经证实的客户隐私侵犯和数据丢失投诉。"
+  }
+}

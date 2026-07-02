@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESG智能平台 — GRI标准查询 · ESG Copilot · 指标数据库</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav-bar">
+  <div class="nav-brand">ESG<span>智能平台</span></div>
+  <div class="nav-tabs">
+    <button class="nav-tab active" data-section="gri-collector" onclick="switchSection('gri-collector')">
+      <span class="icon">📋</span> 行业GRI筛选
+    </button>
+    <button class="nav-tab" data-section="esg-copilot" onclick="switchSection('esg-copilot')">
+      <span class="icon">🤖</span> ESG Copilot
+    </button>
+    <button class="nav-tab" data-section="esg-db" onclick="switchSection('esg-db')">
+      <span class="icon">📊</span> 指标数据库
+    </button>
+  </div>
+</nav>
+
+<div class="container">
+
+  <!-- ════════════ SECTION 1: GRI Collector ════════════ -->
+  <div id="gri-collector" class="section active">
+    <div class="page-title">GRI行业标准筛选与数据采集</div>
+    <div class="page-subtitle">
+      选择行业 → 查看对应的GRI标准及详细解释 → 导出Excel数据采集表用于企业实际数据填报
+    </div>
+
+    <div class="industry-selector" id="industry-selector">
+      <div class="loading">加载行业列表...</div>
+    </div>
+
+    <div id="gri-content" style="display:none;"></div>
+  </div>
+
+  <!-- ════════════ SECTION 2: ESG Copilot ════════════ -->
+  <div id="esg-copilot" class="section">
+    <div class="page-title">ESG Copilot 智能工作台</div>
+    <div class="page-subtitle">
+      一站式获取ESG相关标准要求、报告框架、数据清单和行业对标信息
+    </div>
+
+    <!-- Industry Selector -->
+    <div class="copilot-select">
+      <label style="font-weight:600;margin-right:8px;font-size:14px;">选择行业：</label>
+      <select id="copilot-industry" onchange="onCopilotIndustryChange()">
+        <option value="">— 请选择行业 —</option>
+      </select>
+    </div>
+
+    <!-- Copilot Tabs -->
+    <div class="copilot-tabs">
+      <button class="copilot-tab active" data-tab="gri" onclick="switchCopilotTab('gri')">适用GRI指标</button>
+      <button class="copilot-tab" data-tab="sasb" onclick="switchCopilotTab('sasb')">SASB要求</button>
+      <button class="copilot-tab" data-tab="cdp" onclick="switchCopilotTab('cdp')">CDP问卷章节</button>
+      <button class="copilot-tab" data-tab="report" onclick="switchCopilotTab('report')">ESG报告目录</button>
+      <button class="copilot-tab" data-tab="checklist" onclick="switchCopilotTab('checklist')">数据收集清单</button>
+      <button class="copilot-tab" data-tab="risks" onclick="switchCopilotTab('risks')">风险提示</button>
+      <button class="copilot-tab" data-tab="benchmarks" onclick="switchCopilotTab('benchmarks')">对标企业案例</button>
+    </div>
+
+    <!-- GRI Panel -->
+    <div id="panel-gri" class="copilot-panel active">
+      <div id="copilot-gri-content"><div class="loading">请选择行业加载数据...</div></div>
+    </div>
+
+    <!-- SASB Panel -->
+    <div id="panel-sasb" class="copilot-panel">
+      <div id="copilot-sasb-content"><div class="loading">请选择行业...</div></div>
+    </div>
+
+    <!-- CDP Panel -->
+    <div id="panel-cdp" class="copilot-panel">
+      <div id="copilot-cdp-content"><div class="loading">加载CDP问卷数据...</div></div>
+    </div>
+
+    <!-- Report Panel -->
+    <div id="panel-report" class="copilot-panel">
+      <div id="copilot-report-content"><div class="loading">加载ESG报告目录...</div></div>
+    </div>
+
+    <!-- Checklist Panel -->
+    <div id="panel-checklist" class="copilot-panel">
+      <div id="copilot-checklist-content"><div class="loading">请选择行业加载数据采集清单...</div></div>
+    </div>
+
+    <!-- Risks Panel -->
+    <div id="panel-risks" class="copilot-panel">
+      <div id="copilot-risks-content"><div class="loading">请选择行业查看风险提示...</div></div>
+    </div>
+
+    <!-- Benchmarks Panel -->
+    <div id="panel-benchmarks" class="copilot-panel">
+      <div id="copilot-benchmarks-content"><div class="loading">请选择行业查看对标案例...</div></div>
+    </div>
+  </div>
+
+  <!-- ════════════ SECTION 3: ESG Indicator Database ════════════ -->
+  <div id="esg-db" class="section">
+    <div class="page-title">ESG指标数据库</div>
+    <div class="page-subtitle">
+      浏览全部GRI标准，点击查看完整定义、数据来源、计算方式、关联法规和评级信息
+    </div>
+
+    <!-- Search & Filter -->
+    <input type="text" id="db-search-input" class="db-search" placeholder="搜索GRI编号或名称..." oninput="searchDB()">
+    <div class="db-filters">
+      <button class="filter-btn active" data-filter="all" onclick="filterDB('all')">全部</button>
+      <button class="filter-btn" data-filter="economy" onclick="filterDB('economy')">经济</button>
+      <button class="filter-btn" data-filter="environment" onclick="filterDB('environment')">环境</button>
+      <button class="filter-btn" data-filter="social" onclick="filterDB('social')">社会</button>
+      <button class="filter-btn" data-filter="universal" onclick="filterDB('universal')">通用</button>
+    </div>
+
+    <div id="db-list" class="db-list">
+      <div class="loading">加载指标数据库...</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ── Detail Modal ── -->
+<div id="detail-modal" class="modal-overlay">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeDetail()">&times;</button>
+    <div class="modal-title" id="detail-modal-title">GRI标准</div>
+    <div class="modal-subtitle" id="detail-modal-subtitle">指标名称</div>
+    <div class="detail-grid">
+      <div class="detail-field">
+        <label>中文解释</label>
+        <p id="detail-definition">-</p>
+      </div>
+      <div class="detail-field">
+        <label>英文解释</label>
+        <p id="detail-definition-en">-</p>
+      </div>
+      <div class="detail-field">
+        <label>数据来源</label>
+        <p id="detail-data-source">-</p>
+      </div>
+      <div class="detail-field">
+        <label>计算方式</label>
+        <p id="detail-calculation">-</p>
+      </div>
+      <div class="detail-field">
+        <label>适用行业</label>
+        <p id="detail-industries">-</p>
+      </div>
+      <div class="detail-field">
+        <label>关联法规</label>
+        <p id="detail-regulations">-</p>
+      </div>
+      <div class="detail-field">
+        <label>关联评级</label>
+        <p id="detail-ratings">-</p>
+      </div>
+      <div class="detail-field">
+        <label>行业意义</label>
+        <p id="detail-significance">-</p>
+      </div>
+      <div class="detail-field">
+        <label>关联风险</label>
+        <p id="detail-risk">-</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="/static/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mining",
+    "name": "采矿",
+    "name_en": "Mining",
+    "description": "包括金属矿、非金属矿、煤矿等采矿行业"
+  },
+  {
+    "id": "manufacturing",
+    "name": "制造业",
+    "name_en": "Manufacturing",
+    "description": "包括机械、电子、化工、纺织等各类制造业"
+  },
+  {
+    "id": "energy",
+    "name": "能源",
+    "name_en": "Energy",
+    "description": "包括石油、天然气、电力、新能源等能源行业"
+  },
+  {
+    "id": "finance",
+    "name": "金融",
+    "name_en": "Financial Services",
+    "description": "包括银行、保险、证券、投资等金融服务业"
+  },
+  {
+    "id": "it",
+    "name": "信息技术",
+    "name_en": "Information Technology",
+    "description": "包括软件、硬件、互联网、通信等信息技术行业"
+  },
+  {
+    "id": "construction",
+    "name": "建筑与房地产",
+    "name_en": "Construction & Real Estate",
+    "description": "包括建筑工程、房地产开发、基础设施建设"
+  },
+  {
+    "id": "agriculture",
+    "name": "农业",
+    "name_en": "Agriculture",
+    "description": "包括种植业、畜牧业、渔业、林业等"
+  },
+  {
+    "id": "pharma",
+    "name": "医药健康",
+    "name_en": "Pharma & Healthcare",
+    "description": "包括制药、医疗器械、医疗服务、生物技术等"
+  },
+  {
+    "id": "retail",
+    "name": "零售与消费品",
+    "name_en": "Retail & Consumer Goods",
+    "description": "包括零售、电商、快消品、纺织服装等"
+  },
+  {
+    "id": "transport",
+    "name": "交通运输",
+    "name_en": "Transportation",
+    "description": "包括航空、铁路、公路、水运、物流等"
+  },
+  {
+    "id": "chemical",
+    "name": "化工",
+    "name_en": "Chemicals",
+    "description": "包括基础化工、精细化工、化肥、农药等"
+  }
+]

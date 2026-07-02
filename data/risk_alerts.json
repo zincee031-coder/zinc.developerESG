@@ -1,0 +1,249 @@
+{
+  "mining": [
+    {
+      "risk": "尾矿库安全",
+      "level": "高",
+      "description": "尾矿库溃坝可致灾难性环境事故"
+    },
+    {
+      "risk": "矽肺等职业病",
+      "level": "高",
+      "description": "采矿粉尘暴露导致职业病高发"
+    },
+    {
+      "risk": "水污染与酸性排水",
+      "level": "高",
+      "description": "矿山排水对地下水造成长期污染"
+    },
+    {
+      "risk": "社区土地权争议",
+      "level": "高",
+      "description": "原住民土地纠纷可致项目停滞"
+    },
+    {
+      "risk": "脱碳转型",
+      "level": "中",
+      "description": "碳中和目标对化石燃料形成淘汰压力"
+    }
+  ],
+  "manufacturing": [
+    {
+      "risk": "供应链中断",
+      "level": "高",
+      "description": "地缘政治和自然灾害影响生产连续性"
+    },
+    {
+      "risk": "碳关税影响",
+      "level": "中高",
+      "description": "欧盟CBAM增加出口制造业合规成本"
+    },
+    {
+      "risk": "职业健康安全",
+      "level": "中高",
+      "description": "工伤事故频发需加强安全管理"
+    },
+    {
+      "risk": "化学品管理",
+      "level": "中",
+      "description": "REACH等法规趋严增加合规难度"
+    }
+  ],
+  "energy": [
+    {
+      "risk": "能源转型政策",
+      "level": "高",
+      "description": "碳中和政策对化石能源形成结构性冲击"
+    },
+    {
+      "risk": "碳成本上升",
+      "level": "高",
+      "description": "碳价持续上涨增加运营成本"
+    },
+    {
+      "risk": "资产搁浅",
+      "level": "高",
+      "description": "化石燃料储备面临气候政策搁浅风险"
+    },
+    {
+      "risk": "社区环境许可",
+      "level": "中高",
+      "description": "大型项目环评审批难度增加"
+    }
+  ],
+  "finance": [
+    {
+      "risk": "气候金融风险",
+      "level": "高",
+      "description": "投资组合中高碳资产对金融稳定的影响"
+    },
+    {
+      "risk": "漂绿风险",
+      "level": "中高",
+      "description": "绿色金融声明不实面临监管处罚"
+    },
+    {
+      "risk": "数据安全",
+      "level": "高",
+      "description": "金融数据泄露面临严格处罚和信任崩塌"
+    },
+    {
+      "risk": "负责任融资",
+      "level": "中高",
+      "description": "需加强投融资环境和人权尽职调查"
+    }
+  ],
+  "it": [
+    {
+      "risk": "数据安全与隐私",
+      "level": "高",
+      "description": "个人信息保护法规趋严，违规处罚空前"
+    },
+    {
+      "risk": "AI伦理治理",
+      "level": "中高",
+      "description": "AI伦理和算法偏见监管全球收紧"
+    },
+    {
+      "risk": "电子废弃物",
+      "level": "中",
+      "description": "硬件制造商面临回收和处置责任"
+    },
+    {
+      "risk": "数字鸿沟",
+      "level": "中",
+      "description": "产品可及性不足引发包容性质疑"
+    }
+  ],
+  "construction": [
+    {
+      "risk": "施工安全",
+      "level": "高",
+      "description": "工伤死亡率居高不下"
+    },
+    {
+      "risk": "碳排放与绿色建筑",
+      "level": "中高",
+      "description": "隐含碳减排压力加大"
+    },
+    {
+      "risk": "供应链劳工权益",
+      "level": "中高",
+      "description": "外来务工人员权益保障是核心议题"
+    },
+    {
+      "risk": "土地利用影响",
+      "level": "中",
+      "description": "环评和社区参与要求趋严"
+    }
+  ],
+  "agriculture": [
+    {
+      "risk": "水资源压力",
+      "level": "高",
+      "description": "农业是最大水消耗行业"
+    },
+    {
+      "risk": "生物多样性丧失",
+      "level": "高",
+      "description": "单一种植对生物多样性的影响"
+    },
+    {
+      "risk": "劳工权益",
+      "level": "中高",
+      "description": "季节工人权益和童工强迫劳动风险"
+    },
+    {
+      "risk": "农药化肥合规",
+      "level": "中高",
+      "description": "农药残留标准持续加强"
+    }
+  ],
+  "pharma": [
+    {
+      "risk": "药品定价可及性",
+      "level": "高",
+      "description": "高药价引发社会关注和监管关注"
+    },
+    {
+      "risk": "临床试验伦理",
+      "level": "高",
+      "description": "伦理合规和患者安全是行业基石"
+    },
+    {
+      "risk": "产品质量安全",
+      "level": "高",
+      "description": "质量事故致产品召回和监管行动"
+    },
+    {
+      "risk": "知识产权",
+      "level": "中高",
+      "description": "专利与公共健康的平衡受到关注"
+    }
+  ],
+  "retail": [
+    {
+      "risk": "供应链劳工标准",
+      "level": "高",
+      "description": "供应商劳工问题溯及品牌"
+    },
+    {
+      "risk": "产品安全召回",
+      "level": "中高",
+      "description": "质量问题致召回和信任崩塌"
+    },
+    {
+      "risk": "包装废弃物",
+      "level": "中高",
+      "description": "一次性塑料环保压力推动绿色转型"
+    },
+    {
+      "risk": "数据隐私",
+      "level": "中",
+      "description": "消费者数据面临严格隐私保护要求"
+    }
+  ],
+  "transport": [
+    {
+      "risk": "碳排放与能源转型",
+      "level": "高",
+      "description": "电动化和清洁燃料转型压力大"
+    },
+    {
+      "risk": "运营安全",
+      "level": "高",
+      "description": "交通事故可致人员伤亡和处罚"
+    },
+    {
+      "risk": "燃料价格波动",
+      "level": "中高",
+      "description": "燃料价格直接影响盈利能力"
+    },
+    {
+      "risk": "基础设施老化",
+      "level": "中",
+      "description": "设施老化增加运营风险"
+    }
+  ],
+  "chemical": [
+    {
+      "risk": "工艺安全事故",
+      "level": "高",
+      "description": "化工爆炸泄漏可致灾难性事故"
+    },
+    {
+      "risk": "化学品管理合规",
+      "level": "高",
+      "description": "REACH等注册评估要求不断增加"
+    },
+    {
+      "risk": "有害废弃物处置",
+      "level": "高",
+      "description": "危险废物处理标准趋严"
+    },
+    {
+      "risk": "社区环境争议",
+      "level": "中高",
+      "description": "项目运营面临社区环保强烈关注"
+    }
+  ]
+}

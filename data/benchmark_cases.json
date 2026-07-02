@@ -1,0 +1,112 @@
+{
+  "mining": [
+    {
+      "company": "必和必拓 BHP",
+      "highlight": "2050净零目标，领先的水资源管理，原住民合作"
+    },
+    {
+      "company": "力拓 Rio Tinto",
+      "highlight": "气候变化目标，生物多样性正向影响，尾矿管理"
+    }
+  ],
+  "manufacturing": [
+    {
+      "company": "西门子 Siemens",
+      "highlight": "2030碳中和运营，绿色数字化解决方案"
+    },
+    {
+      "company": "海尔智家",
+      "highlight": "ESG治理体系，绿色制造，全球供应链管理"
+    }
+  ],
+  "energy": [
+    {
+      "company": "壳牌 Shell",
+      "highlight": "能源转型战略，2050净零，碳捕捉技术"
+    },
+    {
+      "company": "中国石化",
+      "highlight": "碳达峰方案，清洁能源转型，绿色企业行动"
+    }
+  ],
+  "finance": [
+    {
+      "company": "汇丰 HSBC",
+      "highlight": "可持续金融目标，净零银行联盟，气候风险管理"
+    },
+    {
+      "company": "中国工商银行",
+      "highlight": "绿色金融体系，ESG信贷政策，气候披露"
+    }
+  ],
+  "it": [
+    {
+      "company": "微软 Microsoft",
+      "highlight": "2030负碳目标，AI伦理框架，水资源正效益"
+    },
+    {
+      "company": "腾讯",
+      "highlight": "碳中和规划，AI for Good，数据安全实践"
+    }
+  ],
+  "construction": [
+    {
+      "company": "万喜 Vinci",
+      "highlight": "2050净零，绿色建筑，施工零事故"
+    },
+    {
+      "company": "中国建筑",
+      "highlight": "绿色建造技术，智慧安全，社区参与"
+    }
+  ],
+  "agriculture": [
+    {
+      "company": "先正达 Syngenta",
+      "highlight": "再生农业实践，生物多样性保护，水效推广"
+    },
+    {
+      "company": "中粮集团",
+      "highlight": "可持续供应链，食品安全追溯，绿色仓储"
+    }
+  ],
+  "pharma": [
+    {
+      "company": "诺华 Novartis",
+      "highlight": "药品可及性模式，临床试验透明，环境可持续"
+    },
+    {
+      "company": "百济神州",
+      "highlight": "创新药可负担性，研发伦理，人才吸引"
+    }
+  ],
+  "retail": [
+    {
+      "company": "沃尔玛 Walmart",
+      "highlight": "Gigaton供应链减排，零浪费，可持续采购"
+    },
+    {
+      "company": "阿里巴巴",
+      "highlight": "碳中和目标，绿色物流包装，平台ESG治理"
+    }
+  ],
+  "transport": [
+    {
+      "company": "达飞轮船 CMA CGM",
+      "highlight": "航运脱碳，LNG绿色燃料，海洋保护"
+    },
+    {
+      "company": "中国国航",
+      "highlight": "碳达峰行动，可持续航空燃料，安全管理"
+    }
+  ],
+  "chemical": [
+    {
+      "company": "巴斯夫 BASF",
+      "highlight": "2050净零碳，循环经济产品组合，责任关怀"
+    },
+    {
+      "company": "万华化学",
+      "highlight": "绿色化工创新，安全生产体系，海外ESG合规"
+    }
+  ]
+}
