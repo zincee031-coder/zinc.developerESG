@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
-import json, sys
-sys.path.insert(0, "/tmp/flask_pkgs")
+import json
 import os
 from flask import Flask, jsonify, request, send_file, render_template
 from io import BytesIO
